@@ -1,6 +1,6 @@
 # GBFS #
 
-GBFS is a specification that allows to specify information about shared mobility. It originated in the bike industry, maintained by MobilityData. 
+GBFS is a specification that allows specifying information about shared mobility. It originated in the bike industry, maintained by MobilityData. 
 
 ## Reference ##
 [source](https://github.com/NABSA/gbfs/blob/v2.3/gbfs.md#files)
@@ -22,4 +22,27 @@ It contains data about several data concepts, with the general idea that this da
 
 The information above is sometimes altered to apply in other situations, like sharing information between the city and bike operators.  
 
-* In vehicle_status / free_bike_status the vehicle id can be misused, to track where vehicles are rent and where vehicles are returned. This conflicts with privacy regulation; people tend to rent the same bike/scooter and their whereabouts are discoverable.
+* In vehicle_status / free_bike_status the vehicle id can be misused, and track where vehicles are rented and where vehicles are returned. This conflicts with privacy regulations; people tend to rent the same bike/scooter and their whereabouts are discoverable.
+
+## CDS-M Details ##
+
+### Configurable fields ###
+The fields in the JSON are described here, but only those that need explanation. The values in the building block, are fixed, unless they are between square brackets ([]).
+
+| name | required | value | description |
+|---|---|---|---|
+|exchangeType|*|must be API OR file-based|| 
+|version|*|[1.1 < version < 3.0]||
+|url|*|[baseUrl]||
+|refreshRate||[refresh rate]||
+
+### Dimensions ###
+
+| name | value | argumentation |
+|---|---|---|
+|privacy|A|<b>Availability</b>: When implemented as described on Github-GBFS, with rotating IDs, it is almost impossible to derive personal movements. Therefore it is marked as an A. When it is misused (fixed IDs), it drops to C.<br><b>Others</b>: no personal information, A.|
+|implementationEffort|B|When it is implemented as separate files, it is the simplest implementation, an A. This limits also the possibility to authenticate, and the available assets files more or less require an API endpoint solution. Therefore it is marked as a B.| 
+|reusability|A|This data can be applied in several domains, to exchange between TO and MPs, towards route planners and to cities.|
+|interoperability|A|This is a worldwide standard, and when it is built as described on the GBFS website, it is highly reusable (A). When a modification is made (static ids), it drops directly to D.|
+|domain|B|When applied in the domain city-transport operator, it would be an A, but this standard is made to exchange data in the mobility domain. Not a perfect fit.|
+
