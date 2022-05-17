@@ -31,18 +31,18 @@ The fields in the JSON are described here, but only those that need explanation.
 
 | name | required | value | description |
 |---|---|---|---|
-|exchangeType|*|must be API OR file-based|| 
-|version|*|[1.1 < version < 3.0]||
-|url|*|[baseUrl]||
-|refreshRate||[refresh rate]||
+|exchangeType|*|must be <i>API</i> OR <i>file-based</i>|Both options are valid; dependent on the chosen value, authentication can be different.| 
+|version|*|[1.1 < version < 2.1]|The allowed version(s), comma separated. Replace this value by f.x. "1.2,2.0,2.1"|
+|url|*|[url]|The URL where this file (or endpoint) can be found, f.x. "https://example.transporter.com/gbfs/system_regions.json"|
+|refreshRate||[refresh rate]|The refresh frequency. Specified in 8601 Duration (see https://en.wikipedia.org/wiki/ISO_8601#Durations). f.x. "PT5M" for 5 minutes.|
 
 ### Dimensions ###
 
 | name | value | argumentation |
 |---|---|---|
-|privacy|A|<b>Availability</b>: When implemented as described on Github-GBFS, with rotating IDs, it is almost impossible to derive personal movements. Therefore it is marked as an A. When it is misused (fixed IDs), it drops to C.<br><b>Others</b>: no personal information, A.|
+|privacy|A|<b>Availability</b>: When implemented as described on Github-GBFS, with rotating IDs, it is almost impossible to derive personal movements. Therefore it is marked as an A. When it is misused (fixed IDs), it drops to C.<br>When it is used together with a use case about origin-destination, it fits the purpose, and it can rise again to B. Be aware of the [[GDPR_mitigative_actions]] you have to take!<br><b>Others</b>: no personal information, A.|
 |implementationEffort|B|When it is implemented as separate files, it is the simplest implementation, an A. This limits also the possibility to authenticate, and the available assets files more or less require an API endpoint solution. Therefore it is marked as a B.| 
-|reusability|A|This data can be applied in several domains, to exchange between TO and MPs, towards route planners and to cities.|
-|interoperability|A|This is a worldwide standard, and when it is built as described on the GBFS website, it is highly reusable (A). When a modification is made (static ids), it drops directly to D.|
+|reusability|A|<b>Availability</b>: This data can be applied in several domains, to exchange between TO and MPs, towards route planners and to cities. Whenever a modification is made (static ids), it drops directly to E.<br><b>Others</b>: fully reusable, A|
+|interoperability|A|This is a worldwide standard (A).|
 |domain|B|When applied in the domain city-transport operator, it would be an A, but this standard is made to exchange data in the mobility domain. Not a perfect fit.|
 
