@@ -40,7 +40,7 @@ The fields in the JSON are described here, but only those that need explanation.
 
 | name | value | argumentation |
 |---|---|---|
-|privacy|A|<b>Availability</b>: When implemented as described on Github-GBFS, with rotating IDs, it is almost impossible to derive personal movements. Therefore it is marked as an A. When it is misused (fixed IDs), it drops to C.<br>When it is used together with a use case about origin-destination, it fits the purpose, and it can rise again to B. Be aware of the [[GDPR_mitigative_actions]] you have to take!<br><b>Others</b>: no personal information, A.|
+|privacy|A|<b>Availability</b>: When implemented as described on Github-GBFS, with rotating IDs, it is almost impossible to derive personal movements. Therefore it is marked as an A. When it is misused (fixed IDs), it drops to C.<br>When it is used together with a use case about origin-destination, it fits the purpose, and it can rise again to B. Be aware of the [[GDPR mitigative actions]] you have to take!<br><b>Others</b>: no personal information, A.|
 |implementationEffort|B|When it is implemented as separate files, it is the simplest implementation, an A. This limits also the possibility to authenticate, and the available assets files more or less require an API endpoint solution. Therefore it is marked as a B.| 
 |reusability|A|<b>Availability</b>: This data can be applied in several domains, to exchange between TO and MPs, towards route planners and to cities. Whenever a modification is made (static ids), it drops directly to E.<br><b>Others</b>: fully reusable, A|
 |interoperability|A|This is a worldwide standard (A).|
