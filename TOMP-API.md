@@ -53,7 +53,7 @@ The fields in the JSON are described here, but only those that need explanation.
 | name | required | value | description |
 |---|---|---|---|
 |version|*|[version]|The allowed version(s), comma separated. Replace this value by f.x. "1.0.0,1.1.0,1.2.2"|
-|url|*|[url]|The URL where this file (or endpoint) can be found, f.x. "https://example.transporter.com/gbfs/system_regions.json"|
+|url|*|[url]|The URL where this file (or endpoint) can be found, f.x. "https://tomp.transporter.com/operator/regions/"|
 
 ### Dimensions ###
 
