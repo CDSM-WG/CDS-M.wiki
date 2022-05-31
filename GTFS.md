@@ -19,7 +19,7 @@ It contains data about several data concepts, with the general idea that this da
 
 ## Modifications ##
 
-No modifications known in the scope city-TO relation.
+No modifications are known in the scope of city-TO relation.
 
 ## CDS-M Details ##
 
@@ -38,7 +38,7 @@ The fields in the JSON are described here, but only those that need explanation.
 |---|---|---|
 |privacy|A|No data set is conflicting with GDPR or related to persons|
 |implementationEffort|B|When it is implemented as separate files, it is the simplest implementation, an A.| 
-|reusability|A|<b>Availability</b>: This data can be applied in several domains, to exchange between TO and MPs, towards route planners, and to cities.|
+|reusability|A|This data can be applied in several domains, to exchange between TO and MPs, towards route planners, and to cities.|
 |interoperability|A|This is a worldwide standard (A).|
 |domain|B|When applied in the domain city-transport operator, it would be an A, but this standard is made to exchange data in the mobility domain. Not a perfect fit.|
 
