@@ -11,6 +11,7 @@ The goal of CDS-M is to avoid creating new standards, and re-using existing stan
 |[[NeTEx]] | technical standard for exchanging Public Transport Network, schedules, and related data |
 |[[SIRI]] |  XML protocol to allow distributed computers to exchange real-time information about public transport services and vehicles |
 |[[SPDP]] | standard for the Publication of Dynamic Parking |
+|[[APDS]] | Standard for Parking |
 |[[TOMP-API]] | standardized and technical interface between MaaS providers and Transport operators |
 |[[OSDM]] | standardized and technical interface, originated from the public transport domain |
 
