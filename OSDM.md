@@ -19,7 +19,7 @@ The OSDM Online API and specification essentially consists of two parts: Offline
 ## Data concepts ##
 OSDM covers a lot of concepts. First we'll address the offline part.
 
-###Offline###
+### Offline ###
 
 |Concept|Remark|
 |---|---|
@@ -32,9 +32,26 @@ OSDM covers a lot of concepts. First we'll address the offline part.
 |cards||
 |locations|connection points, stations, zones|
 
+### Online ###
+|places||
+|trips||
+|offers||
+|bookings||
+|fares||
+|reservations||
+|passengers||
+|purchaser||
+|fulfillments||
+|refunds||
+|exchanges||
+|complaints||
+|products||
+|coach layouts||
+|reduction cards||
+
 ## Modifications ##
 
-None
+None. 
 
 ## MDS Details ##
 
