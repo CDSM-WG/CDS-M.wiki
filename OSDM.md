@@ -33,6 +33,9 @@ OSDM covers a lot of concepts. First we'll address the offline part.
 |locations|connection points, stations, zones|
 
 ### Online ###
+
+|Concept|Remark|
+|---|---|
 |places||
 |trips||
 |offers||
