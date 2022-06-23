@@ -1,6 +1,7 @@
 # JsonLD vocabulary of CDS-M #
 
 The complete list:
+* [specification](https://github.com/CDSM-WG/CDS-M/wiki/vocab#specification)
 * [metadata](https://github.com/CDSM-WG/CDS-M/wiki/vocab#metadata)
 * [use case](https://github.com/CDSM-WG/CDS-M/wiki/vocab#use-case)
 * [standard](https://github.com/CDSM-WG/CDS-M/wiki/vocab#standard)
@@ -9,6 +10,10 @@ The complete list:
 * [transport condition](https://github.com/CDSM-WG/CDS-M/wiki/vocab#transport-condition)
 * [processing condition](https://github.com/CDSM-WG/CDS-M/wiki/vocab#processing-condition)
 * [archive condition](https://github.com/CDSM-WG/CDS-M/wiki/vocab#archive-condition)
+
+## specification
+Definition:  
+Attributes:  
 
 ## metadata
 Definition:  
