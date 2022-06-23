@@ -1,6 +1,6 @@
 # JsonLD vocabulary of CDS-M #
 
-The complete list:
+The list of the most important concepts:
 * [specification](https://github.com/CDSM-WG/CDS-M/wiki/vocab#specification)
 * [meta data](https://github.com/CDSM-WG/CDS-M/wiki/vocab#meta-data)
 * [use case](https://github.com/CDSM-WG/CDS-M/wiki/vocab#use-case)
@@ -12,8 +12,8 @@ The complete list:
 * [archive condition](https://github.com/CDSM-WG/CDS-M/wiki/vocab#archive-condition)
 
 ## specification
-Definition:  
-Attributes:  
+**Definition**: The specification specifies all known dimensions of data exchange. The contract parts, the technical parts, the conditions for transport, processing and archiving, but specifies also the scores on personal aspects and interoperability.   
+
 ```jsonld
 {
   "@context": { 
@@ -33,34 +33,56 @@ Attributes:
 ```
 
 ## meta data
-Definition:  
-Attributes:  
+**Definition**:  
+**Attributes**:  
+| name | type | explanation | 
+|---|---|---|
+| specificationVersion | string | the version number of this instance of a specification<br>first number = use case selection<br>second = ict configuration<br>third = contract configuration |
+| contractors | | |
+| roles | | | 
+| startValidity | | |
+| endValidity | | | 
+
+```jsonld
+{
+  "@context": { 
+	"@vocab": "https://github.com/CDSM-WG/CDS-M/wiki/vocab"
+	"@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#meta-data",
+	"@type": "metaData",
+        "specificationVersion": { "@id": "http://purl.org/dc/terms/hasVersion" },
+        "contractors": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#contractor", "@container": "@set" },
+  }
+}
+``` 
 
 ## use case
-Definition:  
-Attributes:  
+**Definition**:  
+**Attributes**:  
 
 ## standard
-Definition:  
-Attributes:  
+**Definition**:  
+**Attributes**:  
 
 ## contract part
-Definition:  
-Attributes:  
+**Definition**:  
+**Attributes**:  
 
 ## term or condition
-Definition:  
-Attributes:  
+**Definition**:  
+**Attributes**:  
 
 ## transport condition
-Definition:  
-Attributes:  
+**Definition**:  
+**Attributes**:  
 
 ## processing condition
-Definition:  
-Attributes:  
+**Definition**:  
+**Attributes**:  
 
 ## archive condition
-Definition:  
-Attributes:  
+**Definition**:  
+**Attributes**:  
 
+## contractor
+**Definition**:  
+**Type**: text
