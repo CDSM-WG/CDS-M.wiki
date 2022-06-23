@@ -51,7 +51,9 @@ The list of the most important concepts:
     "@vocab": "https://github.com/CDSM-WG/CDS-M/wiki/vocab/",
     "specificationVersion": { "@id": "http://purl.org/dc/terms/hasVersion" },
     "contractors": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#contractor", "@container": "@list" },
-    "roles": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#roles", "@container": "@list" }
+    "roles": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#role", "@container": "@list" }, 
+    "startValidity": { "@id": "http://www.w3.org/2001/XMLSchema#date" },
+    "endValidity": { "@id": "http://www.w3.org/2001/XMLSchema#date" },
   }
 }
 ``` 
@@ -87,3 +89,7 @@ The list of the most important concepts:
 ## contractor
 **Definition**: The formal name of the contractor  
 **Type**: [text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)
+
+## role
+**Definition**: Role of the contractor  
+**Type**: [text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString), allowed values: SUPPLIER, CONSUMER, BOTH
