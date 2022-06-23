@@ -15,6 +15,10 @@ The goal of CDS-M is to avoid creating new standards, and re-using existing stan
 |[[TOMP-API]] | standardized and technical interface between MaaS providers and Transport operators |
 |[[OSDM]] | standardized and technical interface, originated from the public transport domain |
 
+## JsonLD ##
+
+The vocabulary used in CDS-M can be found [[here|vocab]]
+
 *OLD*    
 [MDS-Geopgraphy](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/geography)
 MDS-Geopgraphy is a standard for defining and sharinggeographical information such as municipality borders.
