@@ -2,7 +2,7 @@
 
 The complete list:
 * [specification](https://github.com/CDSM-WG/CDS-M/wiki/vocab#specification)
-* [metadata](https://github.com/CDSM-WG/CDS-M/wiki/vocab#metadata)
+* [meta data](https://github.com/CDSM-WG/CDS-M/wiki/vocab#meta-data)
 * [use case](https://github.com/CDSM-WG/CDS-M/wiki/vocab#use-case)
 * [standard](https://github.com/CDSM-WG/CDS-M/wiki/vocab#standard)
 * [contract part](https://github.com/CDSM-WG/CDS-M/wiki/vocab#contract-part)
