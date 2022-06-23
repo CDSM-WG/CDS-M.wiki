@@ -14,6 +14,23 @@ The complete list:
 ## specification
 Definition:  
 Attributes:  
+```jsonld
+{
+  "@context": { 
+	"@vocab": "https://github.com/CDSM-WG/CDS-M/wiki/vocab"
+	"@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#specification",
+	"@type": "specification",
+	"metaData": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#meta-data" },
+	"useCases": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#use-case", "@container": ["@set" ] },
+	"standards": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#standard", "@container": ["@set" ] },
+	"contractParts": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#contract-part", "@container": ["@set" ] },
+	"termsAndConditions": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#term-or-condition", "@container": ["@set" ] },
+	"transport": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#transport-condition", "@container": ["@set" ] },
+	"processing": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#processing-condition", "@container": ["@set" ] },
+	"archive": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#archive-condition", "@container": ["@set" ] }
+  }
+}
+```
 
 ## metadata
 Definition:  
