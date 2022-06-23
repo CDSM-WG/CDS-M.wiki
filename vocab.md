@@ -33,7 +33,7 @@ The list of the most important concepts:
 ```
 
 ## meta data
-**Definition**:  
+**Definition**: contains the data related to the contract itself, like who's involved, what are their roles and when is the contract valid.  
 **Attributes**:  
 | name | type | explanation | 
 |---|---|---|
