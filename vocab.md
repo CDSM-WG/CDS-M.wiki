@@ -50,7 +50,8 @@ The list of the most important concepts:
 	"@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#meta-data",
 	"@type": "metaData",
         "specificationVersion": { "@id": "http://purl.org/dc/terms/hasVersion" },
-        "contractors": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#contractor", "@container": "@set" },
+        "contractors": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#contractor", "@container": "@list" },
+        "roles": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#roles", "@container": "@list" }
   }
 }
 ``` 
