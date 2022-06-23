@@ -31,7 +31,6 @@ The list of the most important concepts:
   }
 }
 ```
-[jsonld file](specification)
 
 ## meta data
 **Definition**: contains the data related to the contract itself, like who's involved, what are their roles and when is the contract valid.  
