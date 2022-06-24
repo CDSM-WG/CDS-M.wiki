@@ -6,6 +6,7 @@ The list of the most important concepts:
 * [use case](https://github.com/CDSM-WG/CDS-M/wiki/vocab#use-case)
 * [standard](https://github.com/CDSM-WG/CDS-M/wiki/vocab#standard)
 * [contract part](https://github.com/CDSM-WG/CDS-M/wiki/vocab#contract-part)
+* [metrics](https://github.com/CDSM-WG/CDS-M/wiki/vocab#metric)
 * [term or condition](https://github.com/CDSM-WG/CDS-M/wiki/vocab#term-or-condition)
 * [transport condition](https://github.com/CDSM-WG/CDS-M/wiki/vocab#transport-condition)
 * [processing condition](https://github.com/CDSM-WG/CDS-M/wiki/vocab#processing-condition)
@@ -17,14 +18,8 @@ The list of the most important concepts:
 ```jsonld
 {
     "context": {
-        "@vocab": "https://github.com/CDSM-WG/CDS-M/wiki/vocab/",
+        "@vocab": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#specification",
         "xsd": "http://www.w3.org/2001/XMLSchema#",
-        "id": { "@id": "https://schema.org/identifier",
-                "@type": "xsd:text" },
-        "externalReference": { 
-                "@id": "https://schema.org/URL",
-                "@type": "xsd:text" },
-        "story": "https://github.com/CDSM-WG/CDS-M/wiki/vocab/story"  
     }
 }
 ```
@@ -59,7 +54,38 @@ The list of the most important concepts:
 **Definition**:  
 **Attributes**:  
 
+```jsonld 
+{
+    "@context": {
+    "@vocab": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#use-case",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "id": {
+    	"@id": "https://schema.org/identifier",
+    	"@type": "xsd:text"
+    },
+    "externalReference": {
+    	"@id": "https://schema.org/URL",
+    	"@type": "xsd:text"
+    },
+    "story": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#story",
+    "benefits": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#solution",
+    "problemsSolved": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#solution",
+    "standards": "https://raw.githubusercontent.com/CDSM-WG/CDS-M/building-blocks-proposal/standard.jsonld",
+    "metrics": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#metrics",
+    "termsAndConditions": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#term-or-condition",
+    "agreements": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#agreements",
+    "transport": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#transport-condition",
+    "processing": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#processing-condition",
+    "archive": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#archive-condition",
+  }
+}
+```
+
 ## standard
+**Definition**:  
+**Attributes**:  
+
+## metric
 **Definition**:  
 **Attributes**:  
 
