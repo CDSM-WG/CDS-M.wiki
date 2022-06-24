@@ -16,19 +16,16 @@ The list of the most important concepts:
 
 ```jsonld
 {
-  "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#specification",
-  "@type": "specification",
-  "@context": { 
-	"@vocab": "https://github.com/CDSM-WG/CDS-M/wiki/vocab/",
-	"metaData": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#meta-data" },
-	"useCases": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#use-case", "@container": "@set" },
-	"standards": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#standard", "@container": "@set" },
-	"contractParts": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#contract-part", "@container": "@set" },
-	"termsAndConditions": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#term-or-condition", "@container": "@set" },
-	"transport": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#transport-condition", "@container": "@set" },
-	"processing": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#processing-condition", "@container": "@set" },
-	"archive": { "@id": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#archive-condition", "@container": "@set" }
-  }
+    "context": {
+        "@vocab": "https://github.com/CDSM-WG/CDS-M/wiki/vocab/",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "id": { "@id": "https://schema.org/identifier",
+                "@type": "xsd:text" },
+        "externalReference": { 
+                "@id": "https://schema.org/URL",
+                "@type": "xsd:text" },
+        "story": "https://github.com/CDSM-WG/CDS-M/wiki/vocab/story"  
+    }
 }
 ```
 
@@ -86,10 +83,22 @@ The list of the most important concepts:
 **Definition**:  
 **Attributes**:  
 
-## contractor
+## supporting objects
+
+### contractor
 **Definition**: The formal name of the contractor  
 **Type**: [text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)
 
-## role
+### role
 **Definition**: Role of the contractor  
 **Type**: [text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString), allowed values: SUPPLIER, CONSUMER, BOTH
+
+### story
+**Definition**: The user story of this use case
+**Attributes**: 
+| name | type | cardinality | explanation | 
+|---|---|---|---|
+|asA|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|Stakeholder name, f.x. 'city'|
+|iWouldLikeTo|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|measurable information|
+|inOrderTo|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|describe the reason to request this data|
+
