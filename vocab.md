@@ -17,10 +17,17 @@ The list of the most important concepts:
 
 ```jsonld
 {
-    "context": {
+    "@context": {
         "@vocab": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#specification",
-        "xsd": "http://www.w3.org/2001/XMLSchema#",
-    }
+        "metaData": "https://github.com/CDSM-WG/CDS-M/wiki/vocab#meta-data",
+        "useCases": { "@id" : "https://github.com/CDSM-WG/CDS-M/blob/main/jsonld/use-case.jsonld", "@container": "@set" },
+        "standards": { "@id" : "https://github.com/CDSM-WG/CDS-M/blob/main/jsonld/standard.jsonld", "@container": "@set" },
+        "termsAndConditions": { "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#term-or-condition", "@container": "@set" },
+        "contractParts": { "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#agreements", "@container": "@set" },
+        "transport": { "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#transport-condition", "@container": "@set" },
+        "processing": { "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#processing-condition", "@container": "@set" },
+        "archive": { "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#archive-condition", "@container": "@set" }
+  }
 }
 ```
 
@@ -83,7 +90,94 @@ The list of the most important concepts:
 
 ## standard
 **Definition**:  
-**Attributes**:  
+**Attributes**: 
+
+```jsonld
+{
+    "@context": {
+        "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#standard",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "type": {
+            "@type": "xsd:text"
+        },
+        "name": {
+            "@id": "https://schema.org/identifier",
+            "@type": "xsd:text"
+        },
+        "bbversion": {
+            "@type": "xsd:number",
+            "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#building-block-version"
+        },
+        "description": {
+            "@type": "xsd:text"
+        },
+        "conflicts": { "@id" : "https://schema.org/URL", "@container": "@set", "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#conflict" },
+        "conflictsWhenNotMet": { "@id" : "https://schema.org/URL", "@container": "@set", "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#unmet-conflict" }, 
+        "part": {
+            "@id": "https://schema.org/identifier",
+            "@type": "xsd:text",
+            "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#standard-part"
+        },
+        "version": {
+            "@id": "https://schema.org/identifier",
+            "@type": "xsd:text"
+        },
+        "externalReference": { "@id" : "https://schema.org/URL" },
+        "exchangeType": {
+            "@type": "xsd:text",
+            "enum": ["API", "SOAP", "file-based"],
+            "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#exchange-type"
+        },
+        "url": { "@id" : "https://schema.org/URL" },
+        "authentications": { "@id" : "https://schema.org/URL", "@container": "@set", "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#authentication-methods" },
+        "explanation": { "@type": "xsd:text" },
+        "privacy": {
+            "@type": "xsd:text",
+            "enum": ["A", "B", "C", "D", "E"],
+            "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#privacy-scale"
+        },
+        "implementationEffort": {
+            "@type": "xsd:text",
+            "enum": ["A", "B", "C", "D", "E"],
+            "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#implementation-effort-scale"
+        },
+        "reusability": {
+            "@type": "xsd:text",
+            "enum": ["A", "B", "C", "D", "E"],
+            "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#reusability-scale"
+        },
+        "interoperability": {
+            "@type": "xsd:text",
+            "enum": ["A", "B", "C", "D", "E"],
+            "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#interoperability-scale"
+        },
+        "domain": {
+            "@type": "xsd:text",
+            "enum": ["A", "B", "C", "D", "E"],
+            "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#domain-fit-scale"
+        },
+        "fieldModifications": { "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#field-modification", 
+            "@container": "@set" },
+        "mediumType": {
+            "@type": "xsd:text",
+            "enum": ["json-file", "xml-file", "comma-delimited-csv-file", "semicolon-delimited-csv-file", "pipe-delimited-csv-file", "shapefile"],
+            "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#medium-type"
+        },
+        "schema": {
+            "@type": "xsd:text",
+            "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#standard-schema"
+        },
+        "refreshRate": {
+            "@type": "xsd:number",
+            "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#refresh-rate"
+        },
+        "aggregationLevel": {
+            "@id" : "https://schema.org/URL",
+            "@vocab" : "https://github.com/CDSM-WG/CDS-M/wiki/vocab#aggregation-level"
+        }
+    }
+}
+``` 
 
 ## metric
 **Definition**:  
@@ -111,22 +205,71 @@ The list of the most important concepts:
 
 ## supporting objects
 
+### aggregation level
+**Definition**:  
+**Attributes**:
+
+### authentication method
+**Definition**:  
+**Attributes**:
+
+### building block version
+**Definition**:  
+**Attributes**:
+
+### conflict
+**Definition**:  
+**Attributes**:
+
+### conflict not met
+**Definition**:  
+**Attributes**:
+
 ### contractor
 **Definition**: The formal name of the contractor  
 **Type**: [text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)
 
+### domain fit scale
+**Definition**:  
+**Attributes**:
+
+### exchange type
+**Definition**:  
+**Attributes**:
+
+### field modification
+**Definition**:  
+**Attributes**:
+
+### implementation effort scale
+**Definition**:  
+**Attributes**:
+
+### interoperability scale
+**Definition**:  
+**Attributes**:
+
+### medium type
+**Definition**:  
+**Attributes**:
+
+"json-file", "xml-file", "comma-delimited-csv-file", "semicolon-delimited-csv-file", "pipe-delimited-csv-file", "shapefile"
+
+### privacy scale
+**Definition**:  
+**Attributes**:
+
+### refresh rate
+**Definition**:  
+**Attributes**:
+
+### reusability scale
+**Definition**:  
+**Attributes**:
+
 ### role
 **Definition**: Role of the contractor  
 **Type**: [text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString), allowed values: SUPPLIER, CONSUMER, BOTH
-
-### story
-**Definition**: The user story of this use case
-**Attributes**: 
-| name | type | cardinality | explanation | 
-|---|---|---|---|
-|asA|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|Stakeholder name, f.x. 'city'|
-|iWouldLikeTo|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|measurable information|
-|inOrderTo|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|describe the reason to request this data|
 
 ### solution
 **Definition**: a description of the solution and to whom it applies 
@@ -136,3 +279,19 @@ The list of the most important concepts:
 |to|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|The role to whom it applies|
 |items|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1..n|The description of the solution|
 
+### standard part
+**Definition**:  
+**Attributes**:
+
+### standard schema
+**Definition**:  
+**Attributes**:
+
+### story
+**Definition**: The user story of this use case
+**Attributes**: 
+| name | type | cardinality | explanation | 
+|---|---|---|---|
+|asA|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|Stakeholder name, f.x. 'city'|
+|iWouldLikeTo|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|measurable information|
+|inOrderTo|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|describe the reason to request this data|
