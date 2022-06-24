@@ -102,3 +102,11 @@ The list of the most important concepts:
 |iWouldLikeTo|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|measurable information|
 |inOrderTo|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|describe the reason to request this data|
 
+### solution
+**Definition**: a description of the solution and to whom it applies 
+**Attributes**: 
+| name | type | cardinality | explanation | 
+|---|---|---|---|
+|to|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|The role to whom it applies|
+|items|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1..n|The description of the solution|
+
