@@ -15,7 +15,7 @@ The goal of CDS-M is to avoid creating new standards, and re-using existing stan
 |[[TOMP-API]] | standardized and technical interface between MaaS providers and Transport operators |
 |[[OSDM]] | standardized and technical interface, originated from the public transport domain |
 
-## JsonLD ##
+## JSON-LD ##
 
 The vocabulary used in CDS-M can be found [[here|vocab]]
 
