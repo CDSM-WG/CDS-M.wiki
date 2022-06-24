@@ -229,6 +229,10 @@ The list of the most important concepts:
 **Definition**: The formal name of the contractor  
 **Type**: [text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)
 
+### data protection scale
+**Definition**:  
+**Attributes**:
+
 ### domain fit scale
 **Definition**:  
 **Attributes**:
