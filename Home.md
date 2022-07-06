@@ -1,6 +1,5 @@
-*Under construction*
-
 The goal of CDS-M is to avoid creating new standards, and re-using existing standards where possible. Currently, we aim to use the following standards as a base. This list will be updated over time.
+
 |Standard name| Description |
 |---|---|
 |[[DATEX-II]] | standard for the exchange of traffic-related data. | 
