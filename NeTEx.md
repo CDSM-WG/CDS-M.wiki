@@ -1,11 +1,13 @@
 # NeTEx #
 
-NeTEx is a [CEN Technical Standard ](https://www.cen.eu/work/endev/whatisen/pages/default.aspx)for exchanging Public Transport schedules and related data. It is divided into three parts, each covering a functional subset of the [CEN Transmodel ](http://transmodel-cen.eu/)for Public Transport Information:
+NeTEx is a [CEN Technical Standard ](https://www.cen.eu/work/endev/whatisen/pages/default.aspx)for exchanging Public Transport schedules and related data. It is divided into three parts, each covering a functional subset of the [CEN Transmodel ](http://transmodel-cen.eu/)for Public Transport Information.
 
 ## Reference ##
 [source](https://www.netex-cen.eu/)
 
 ## Data concepts ##
+NeTEx contains a lot of concepts, grouped in 6 parts.  
+
 * Part 1 describes the Public Transport Network topology (CEN/TS 16614-1:2014);
 * Part 2 describes Scheduled Timetables (CEN/TS 16614-2:2014);
 * Part 3 covers Fare information (CEN/TS 16614-3:2015)
