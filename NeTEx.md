@@ -6,12 +6,12 @@ NeTEx is a [CEN Technical Standard ](https://www.cen.eu/work/endev/whatisen/page
 [source](https://www.netex-cen.eu/)
 
 ## Data concepts ##
-Part 1 describes the Public Transport Network topology (CEN/TS 16614-1:2014);
-Part 2 describes Scheduled Timetables (CEN/TS 16614-2:2014);
-Part 3 covers Fare information (CEN/TS 16614-3:2015)
-Part 4 European Passenger Information Profile – EPIP (CEN/TS 16614-4:2017)
-Part 5 Alternative modes exchange format (CEN/TS 16614-5:2021)
-Part 6 European Passenger Information Accessibility Profile – EPIAP (under definition)
+* Part 1 describes the Public Transport Network topology (CEN/TS 16614-1:2014);
+* Part 2 describes Scheduled Timetables (CEN/TS 16614-2:2014);
+* Part 3 covers Fare information (CEN/TS 16614-3:2015)
+* Part 4 European Passenger Information Profile – EPIP (CEN/TS 16614-4:2017)
+* Part 5 Alternative modes exchange format (CEN/TS 16614-5:2021)
+* Part 6 European Passenger Information Accessibility Profile – EPIAP (under definition)
 
 ## Modifications ##
 
