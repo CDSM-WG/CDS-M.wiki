@@ -1,6 +1,7 @@
-The goal of CDS-M is to avoid creating new standards, and re-using existing standards where possible. Currently, we aim to use the following standards as a base. This list will be updated over time.
+## Standards ##
+One of the goals of CDS-M is to avoid creating new standards, and re-using existing standards where possible. Currently, we aim to use the following standards as a base. This list will be updated over time. In the library (main branche), you can find the 'building blocks', where the specification refers to.
 
-|Standard name| Description |
+|Name| Description |
 |---|---|
 |[[DATEX-II]] | standard for the exchange of traffic-related data. | 
 |[[GBFS]] | open data standard for shared mobility. |
