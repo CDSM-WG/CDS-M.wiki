@@ -1,11 +1,9 @@
-# GBFS #
-
 GBFS is a specification that allows specifying information about shared mobility. It originated in the bike industry, maintained by MobilityData. 
 
-## Reference ##
+# Reference #
 [source](https://github.com/NABSA/gbfs/blob/v2.3/gbfs.md#files)
 
-## Data concepts ##
+# Data concepts #
 It contains data about several data concepts, with the general idea that this data is relevant for the end-user and planning tools.
 
 |Concept|Remark|
@@ -18,27 +16,27 @@ It contains data about several data concepts, with the general idea that this da
 |Prices|<b>system_pricing_plans</b>: System pricing scheme.|
 |Other|<b>system_alerts</b>: Current system alerts.|
 
-## CDS-M Applicable standards ##
+# CDS-M Applicable standards #
 The information above is sometimes altered to apply in other situations, like sharing information between the city and bike operators.  
 
 * In vehicle_status / free_bike_status the vehicle id can be misused, and track where vehicles are rented and where vehicles are returned. This conflicts with privacy regulations; people tend to rent the same bike/scooter and their whereabouts are discoverable.
 
-### `Free bike status` ###
+## `Free bike status` ##
 The endpoint for publishing free bikes (or assets)
-### `Free bike status with non-rotating asset-ids` ###
+## `Free bike status with non-rotating asset-ids` ##
 similar to 'free bike status', but with static asset-ids. This has the consequence that the asset can be tracked from rental to return. It creates the possibility to determine Origin-Destination matrices. The negative side is that it is pseudo personal information. According to GDPR it requires bilateral agreements and DPIAs.
-### `Geofencing zones` ### 
+## `Geofencing zones` ## 
 speed limits, parking, and accessibility areas.
-### `System regions` ###
+## `System regions` ##
 operating areas
-### `Vehicle status` ###
+## `Vehicle status` ##
 The newer version of 'free bike status'
-### `Vehicle status with non-rotating asset-ids` ###
+## `Vehicle status with non-rotating asset-ids` ##
 The newer version of 'Free bike status with non-rotating asset-ids', but with the same advantage and disadvantage.
 
-## CDS-M Details ##
+# CDS-M Details #
 
-### Configurable fields ###
+## Configurable fields ##
 The fields in the JSON are described here, but only those that need explanation. The values in the building block, are fixed, unless they are between square brackets ([]).
 
 | name | required | value | description |
@@ -48,7 +46,7 @@ The fields in the JSON are described here, but only those that need explanation.
 |url|*|[url]|The URL where this file (or endpoint) can be found, f.x. "https://example.transporter.com/gbfs/system_regions.json"|
 |refreshRate||[refresh rate]|The refresh frequency. Specified in 8601 Duration (see https://en.wikipedia.org/wiki/ISO_8601#Durations). f.x. "PT5M" for 5 minutes.|
 
-### Dimensions ###
+## Dimensions ##
 
 | name | value | argumentation |
 |---|---|---|
@@ -57,4 +55,3 @@ The fields in the JSON are described here, but only those that need explanation.
 |reusability|A|<b>Availability</b>: This data can be applied in several domains, to exchange between TO and MPs, towards route planners and to cities. Whenever a modification is made (static ids), it drops directly to E.<br><b>Others</b>: fully reusable, A|
 |interoperability|A|This is a worldwide standard (A).|
 |domain|B|When applied in the domain city-transport operator, it would be an A, but this standard is made to exchange data in the mobility domain. Not a perfect fit.|
-
