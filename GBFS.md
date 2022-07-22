@@ -29,13 +29,13 @@ The information above is sometimes altered to apply in other situations, like sh
 The endpoint for publishing free bikes (or assets)
 #### `Free bike status with non-rotating asset-ids` ####
 similar to 'free bike status', but with static asset-ids. This has the consequence that the asset can be tracked from rental to return. It creates the possibility to determine Origin-Destination matrices. The negative side is that it is pseudo personal information. According to GDPR it requires bilateral agreements and DPIAs.
-#### `geofencing zones` #### 
+#### `Geofencing zones` #### 
 speed limits, parking, and accessibility areas.
-#### `system regions` ####
+#### `System regions` ####
 operating areas
-#### `vehicle status` ####
+#### `Vehicle status` ####
 The newer version of 'free bike status'
-#### `vehicle status with non-rotating asset-ids` ####
+#### `Vehicle status with non-rotating asset-ids` ####
 The newer version of 'Free bike status with non-rotating asset-ids', but with the same advantage and disadvantage.
 
 ## CDS-M Details ##
