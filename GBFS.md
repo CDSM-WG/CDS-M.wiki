@@ -18,24 +18,22 @@ It contains data about several data concepts, with the general idea that this da
 |Prices|<b>system_pricing_plans</b>: System pricing scheme.|
 |Other|<b>system_alerts</b>: Current system alerts.|
 
-## Modifications ##
-
+## CDS-M Applicable standards ##
 The information above is sometimes altered to apply in other situations, like sharing information between the city and bike operators.  
 
 * In vehicle_status / free_bike_status the vehicle id can be misused, and track where vehicles are rented and where vehicles are returned. This conflicts with privacy regulations; people tend to rent the same bike/scooter and their whereabouts are discoverable.
 
-### CDS-M Applicable standards ###
-#### `Free bike status` ####
+### `Free bike status` ###
 The endpoint for publishing free bikes (or assets)
-#### `Free bike status with non-rotating asset-ids` ####
+### `Free bike status with non-rotating asset-ids` ###
 similar to 'free bike status', but with static asset-ids. This has the consequence that the asset can be tracked from rental to return. It creates the possibility to determine Origin-Destination matrices. The negative side is that it is pseudo personal information. According to GDPR it requires bilateral agreements and DPIAs.
-#### `Geofencing zones` #### 
+### `Geofencing zones` ### 
 speed limits, parking, and accessibility areas.
-#### `System regions` ####
+### `System regions` ###
 operating areas
-#### `Vehicle status` ####
+### `Vehicle status` ###
 The newer version of 'free bike status'
-#### `Vehicle status with non-rotating asset-ids` ####
+### `Vehicle status with non-rotating asset-ids` ###
 The newer version of 'Free bike status with non-rotating asset-ids', but with the same advantage and disadvantage.
 
 ## CDS-M Details ##
