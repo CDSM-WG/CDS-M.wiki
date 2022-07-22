@@ -1,9 +1,9 @@
 The [Mobility Data Specification](https://github.com/openmobilityfoundation/mobility-data-specification) (MDS) helps cities interact with companies who operate vehicles in the public right-of-way. MDS is a key piece of digital infrastructure that supports the effective implementation of mobility policies for [over 115 cities](https://www.openmobilityfoundation.org/mds-users/) around the world.
 
-## Reference ##
+# Reference #
 [source](https://github.com/openmobilityfoundation/mobility-data-specification)
 
-## Data concepts ##
+# Data concepts #
 MDS has described the endpoints for cities and mobility providers. The mobility provider has a 'provider' module, and the city ('regulatory agencies') has the other modules: 'agency', 'policy', 'geography', 'jurisdiction' and 'metrics'.
 
 <i>Provider</i>  
@@ -42,9 +42,30 @@ MDS has described the endpoints for cities and mobility providers. The mobility 
 |---|---|
 |Jurisdiction||
 
-## Modifications ##
+## CDS-M Applicable standards ##
 
-All known modifications are due to GDPR compliancy  
+### `provider - status changes` ###
+When an asset changes state, it reports it using this endpoint. The asset has a fixed ID, so it can be traced. Pseudo personal information.
+
+### `provider - status changes without IDs` ###
+When an asset changes state, it reports it using this endpoint. The asset has no fixed ID. It is possible to find out where assets are starting a rental or returned.
+
+### `provider - stops` ###
+
+### `provider - trips` ###
+Completed trips are reported using this endpoint. It are personal movements (even trackable due to the fixed ID) and thereby personal information. 
+
+### `provider - trips without IDs and route` ###
+Similar to the previous one, but now completely stripped. 
+
+### `provider - trips without IDs and blurred start and end` ###
+### `provider - trips without IDs and start and end` ###
+### `provider - vehicles` ###
+### `provider - vehicles without IDs` ###
+### `provider - vehicles non-booked` ###
+### `provider - vehicles without IDs and non-booked` ###
+
+All known modifications are due to GDPR compliance  
 * provider/status_change : without IDs 
 * provider/trips: 
     * without IDs and without route
@@ -55,9 +76,9 @@ All known modifications are due to GDPR compliancy
     * without IDs and non-booked
     * without IDs
 
-## MDS Details ##
+# MDS Details #
 
-### Configurable fields ###
+## Configurable fields ##
 The fields in the JSON are described here, but only those that need explanation. The values in the building block, are fixed, unless they are between square brackets ([]).
 
 | name | required | value | description |
@@ -66,7 +87,7 @@ The fields in the JSON are described here, but only those that need explanation.
 |url|*|[url]|The URL where this file (or endpoint) can be found, f.x. "https://example.transporter.com/gbfs/system_regions.json"|
 |refreshRate||[refresh rate]|The refresh frequency. Specified in 8601 Duration (see https://en.wikipedia.org/wiki/ISO_8601#Durations). f.x. "PT5M" for 5 minutes.|
 
-### Dimensions ###
+## Dimensions ##
 
 | name | value | argumentation |
 |---|---|---|
