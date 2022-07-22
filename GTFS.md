@@ -1,11 +1,9 @@
-# GTFS #
-
 The General Transit Feed Specification (GTFS) defines a common format for public transportation schedules and associated geographic information.
 
-## Reference ##
+# Reference #
 [source](https://github.com/google/transit/tree/master/gtfs/spec/en)
 
-## Data concepts ##
+# Data concepts #
 It contains data about several data concepts, with the general idea that this data is relevant for the end-user and planning tools. Look at the [reference](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#dataset-files) for more details.
 
 |Concept|Remark|
@@ -16,14 +14,13 @@ It contains data about several data concepts, with the general idea that this da
 |Calendar|<b>calendar<br><b>dates</b>|
 |Pathways, levels|<b>pathways<br><b>levels<br><b>shapes|
 
+# CDS-M Applicable standards #
 
-## Modifications ##
+No modifications are known in the scope of city-TO relation, but all GTFS files don't contain (in)direct personal data.
 
-No modifications are known in the scope of city-TO relation.
+# CDS-M Details #
 
-## CDS-M Details ##
-
-### Configurable fields ###
+## Configurable fields ##
 The fields in the JSON are described here, but only those that need explanation. The values in the building block, are fixed, unless they are between square brackets ([]).
 
 | name | required | value | description |
@@ -32,7 +29,7 @@ The fields in the JSON are described here, but only those that need explanation.
 |url|*|[url]|The URL where this file (or endpoint) can be found, f.x. "https://example.transporter.com/gtfs/agency.txt"|
 |refreshRate||[refresh rate]|The refresh frequency. Specified in 8601 Duration (see https://en.wikipedia.org/wiki/ISO_8601#Durations). f.x. "PT5M" for 5 minutes.|
 
-### Dimensions ###
+## Dimensions ##
 
 | name | value | argumentation |
 |---|---|---|
