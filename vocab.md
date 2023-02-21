@@ -298,4 +298,4 @@ The list of the most important concepts:
 |---|---|---|---|
 |asA|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|Stakeholder name, f.x. 'city'|
 |iWouldLikeTo|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|measurable information|
-|inOrderTo|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1|describe the reason to request this data|
+|inOrderTo|[text](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)|1..n|describe the reason(s) to request this data, array|
