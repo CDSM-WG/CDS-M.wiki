@@ -50,31 +50,103 @@ When an asset changes state, it reports it using this endpoint. The asset has a 
 ### `provider - status changes without IDs` ###
 When an asset changes state, it reports it using this endpoint. The asset has no fixed ID. It is possible to find out where assets are starting a rental or returned.
 
+In the /provider/requirements endpoint you can specify this behavior using the field 'disallowed_fields'. Snippet below:
+```json
+{
+  "metadata": { ... },
+  "programs": [
+    { ... ,
+      "required_data_specs": [
+        {
+          "data_spec_name": "MDS",
+          "version": "1.2.0",
+          "required_apis": [
+            {
+              "api_name": "provider",
+              "required_endpoints": [
+                {
+                  "endpoint_name": "status_changes.json",
+                  "disallowed_fields": [
+                    "device_id", "vehicle_id", "trip_id"
+                  ]
+                }
+              ...
+}
+```
+
 ### `provider - stops` ###
+All stops are actually reporting the availability on 'stations' or 'hubs'. It doesn't contain any personal information, but, when scraping it, it can tell a bit about the success (or failure) of its operations.
 
 ### `provider - trips` ###
-Completed trips are reported using this endpoint. It are personal movements (even trackable due to the fixed ID) and thereby personal information. 
+Completed trips are reported using this endpoint. It contains personal movements (even trackable due to the fixed ID) and thereby personal information. 
 
 ### `provider - trips without IDs and route` ###
 Similar to the previous one, but now completely stripped. 
 
-### `provider - trips without IDs and blurred start and end` ###
-### `provider - trips without IDs and start and end` ###
-### `provider - vehicles` ###
-### `provider - vehicles without IDs` ###
-### `provider - vehicles non-booked` ###
-### `provider - vehicles without IDs and non-booked` ###
+In the /provider/requirements endpoint you can specify this behavior using the field 'disallowed_fields'. Snippet below:
+```json
+{
+  "metadata": { ... },
+  "programs": [
+    { ... ,
+      "required_data_specs": [
+        {
+          "data_spec_name": "MDS",
+          "version": "1.2.0",
+          "required_apis": [
+            {
+              "api_name": "provider",
+              "required_endpoints": [
+                {
+                  "endpoint_name": "trips.json",
+                  "disallowed_fields": [
+                    "device_id", "vehicle_id", "route", "parking_verification_url"
+                  ]
+                }
+              ...
+}
+```
 
-All known modifications are due to GDPR compliance  
-* provider/status_change : without IDs 
-* provider/trips: 
-    * without IDs and without route
-    * without IDs and blurred start and end location in route only
-    * without IDs and start and end location in route only
-* provider/vehicles:
-    * only non-booked
-    * without IDs and non-booked
-    * without IDs
+### `provider - trips without IDs and blurred start and end` ###
+It is the same as `provider - trips without IDs and route`, but now it contains the route, but the start and end MUST be blurred/displaced.  
+
+### `provider - trips without IDs and start and end` ###
+It is the same as `provider - trips without IDs and route`, but now it contains the route, but the start and end of the trip MUST be stripped off (randomized number of meters).  
+
+### `provider - vehicles` ###
+This endpoint contains the current status & position of a vehicle but also specifies characteristics like vehicle type or propulsion type.
+
+### `provider - vehicles without IDs` ###
+Same as the previous, but without the IDs and locations (device_id, vehicle_id, last_event_location, current_location)
+
+In the /provider/requirements endpoint you can specify this behavior using the field 'disallowed_fields'. Snippet below:
+```json
+{
+  "metadata": { ... },
+  "programs": [
+    { ... ,
+      "required_data_specs": [
+        {
+          "data_spec_name": "MDS",
+          "version": "1.2.0",
+          "required_apis": [
+            {
+              "api_name": "provider",
+              "required_endpoints": [
+                {
+                  "endpoint_name": "vehicles.json",
+                  "disallowed_fields": [
+                    "device_id", "vehicle_id", "last_event_location", "current_location"
+                  ]
+                }
+              ...
+}
+```
+### `provider - vehicles non-booked` ###
+Same as the original one, except for the fact that only vehicles are returned that are non-booked (in other words, on the move with people driving it).
+
+### `provider - vehicles without IDs and non-booked` ###
+The most strict one. Only the non-booked ones, even without IDs and locations (device_id, vehicle_id, last_event_location, current_location).
 
 # MDS Details #
 
