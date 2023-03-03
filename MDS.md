@@ -33,7 +33,7 @@ MDS has described the endpoints for cities and mobility providers. The mobility 
 |---|---|
 |Policy||
 |Geography||
-|Requirement||
+|Requirement|Description of the implementation|
 |Rule (&types & units)||
 
 <i>Jurisdiction</i>
