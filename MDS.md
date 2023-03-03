@@ -44,8 +44,10 @@ MDS has described the endpoints for cities and mobility providers. The mobility 
 
 ## CDS-M Applicable standards ##
 
+for GDPR related information, see https://www.openmobilityfoundation.org/using-mds-under-gdpr/.
+
 ### `provider - status changes` ###
-When an asset changes state, it reports it using this endpoint. The asset has a fixed ID, so it can be traced. Pseudo personal information.
+When an asset changes state, it reports it using this endpoint. The asset has a fixed ID, so it can be traced. Pseudo-personal information.
 
 ### `provider - status changes without IDs` ###
 When an asset changes state, it reports it using this endpoint. The asset has no fixed ID. It is possible to find out where assets are starting a rental or returned.
